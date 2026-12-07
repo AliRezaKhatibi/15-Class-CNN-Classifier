@@ -82,13 +82,14 @@ EfficientNetB0 (base model)
       <pre><code>git clone https://github.com/AliRezaKhatibi/15-Class-CNN-Classifier.git</code></pre>
     </li>
     <li>Install dependencies:
-      <pre><code>pip install -r requirements.txt</code></pre>
+      <pre><code>python -m pip install jupyter numpy pandas pillow plotly matplotlib seaborn scikit-learn tensorflow==2.12.*</code></pre>
     </li>
     <li>Download dataset from <a href="https://www.kaggle.com/datasets/meetnagadia/human-action-recognition-har-dataset">Kaggle</a> and place in <code>Data/</code> directory</li>
   </ol>
   
   <h3>🏋️ Training the Model</h3>
-  <pre><code>python train.py --epochs 60 --batch_size 32</code></pre>
+  <p>Run from the repository root with a compatible Python environment (for TensorFlow 2.12, Python 3.8–3.11). The notebook reads the tracked CSV files under <code>Data/</code>; check that the corresponding images are present before running training cells.</p>
+  <pre><code>jupyter notebook &quot;Action Recognition_code.ipynb&quot;</code></pre>
 
 
 
