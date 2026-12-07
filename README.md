@@ -13,7 +13,7 @@
 </div>
 
 <div style="background-color: #f8f9fa; padding: 20px; border-radius: 10px; border-left: 5px solid #6c757d;">
-  <p>This project implements a <strong>15-class human action recognition system</strong> using transfer learning with <strong>EfficientNetB0</strong>. The model accurately classifies various human activities from images with 86% accuracy and 76% val_accuracy.</p>
+  <p>This project implements a <strong>15-class human action recognition system</strong> using transfer learning with <strong>EfficientNetB0</strong>. The original project reports 86% accuracy and 76% validation accuracy. These historical figures are not a newly reproduced independent test result.</p>
 </div>
 
 <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin: 20px 0;">
@@ -90,19 +90,8 @@ EfficientNetB0 (base model)
   <h3>🏋️ Training the Model</h3>
   <p>Run from the repository root with a compatible Python environment (for TensorFlow 2.12, Python 3.8–3.11). The notebook reads the tracked CSV files under <code>Data/</code>; check that the corresponding images are present before running training cells.</p>
   <pre><code>jupyter notebook &quot;Action Recognition_code.ipynb&quot;</code></pre>
+</div>
 
+## Evaluation and reproducibility
 
-
-
-
-
-
-
-
-
-
-  ######################################
-
-
-
-
+Record the dataset version, split seed, class mapping and preprocessing used for a new run. Report training and validation metrics separately from an independent held-out test result. If no held-out test has been evaluated, state that explicitly rather than treating validation accuracy as test accuracy.
