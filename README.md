@@ -79,12 +79,12 @@ EfficientNetB0 (base model)
   <h3>📥 Installation</h3>
   <ol>
     <li>Clone the repository:
-      <pre><code>git clone https://github.com/your-username/15-Class-CNN-Classifier.git</code></pre>
+      <pre><code>git clone https://github.com/AliRezaKhatibi/15-Class-CNN-Classifier.git</code></pre>
     </li>
     <li>Install dependencies:
       <pre><code>pip install -r requirements.txt</code></pre>
     </li>
-    <li>Download dataset from <a href="[Data](https://www.kaggle.com/datasets/meetnagadia/human-action-recognition-har-dataset)">Kaggle</a> and place in <code>Data/</code> directory</li>
+    <li>Download dataset from <a href="https://www.kaggle.com/datasets/meetnagadia/human-action-recognition-har-dataset">Kaggle</a> and place in <code>Data/</code> directory</li>
   </ol>
   
   <h3>🏋️ Training the Model</h3>
