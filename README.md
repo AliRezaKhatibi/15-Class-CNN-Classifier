@@ -23,7 +23,7 @@
       <li>Total images: 12,600</li>
       <li>Image dimensions: 224×224×3</li>
       <li>Training samples: 10,080 (80%)</li>
-      <li>Test samples: 2,520 (20%)</li>
+      <li>Unlabeled test samples: 2,520 (20%) — see <a href="Data/README.md">dataset format</a></li>
     </ul>
   </div>
   
